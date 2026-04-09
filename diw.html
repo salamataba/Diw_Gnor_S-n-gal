@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Diw Gnor Sénégal</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<header>
+    <h1>Diw Gnor Sénégal</h1>
+    <nav>
+        <a href="#" onclick="afficherSection('accueil')">Accueil</a>
+        <a href="#" onclick="afficherSection('produits')">Produits</a>
+        <a href="#" onclick="afficherSection('contact')">Contact</a>
+        <a href="#" onclick="afficherSection('panierSection')">Panier</a>
+    </nav>
+</header>
+
+<!-- ACCUEIL -->
+<section id="accueil" class="banniere">
+    <h2>Beurre naturel 100% local</h2>
+</section>
+
+<!-- PRODUITS -->
+<section id="produits" class="produits">
+    <h2>Nos Produits</h2>
+
+    <div class="produit">
+        <img src="images/beurre1.jpg" alt="Beurre liquide 1">
+        <h3>Beurre liquide 1</h3>
+        <p>1500 FCFA</p>
+        <button onclick="ajouterPanier('Beurre liquide 1',1500)">Ajouter</button>
+    </div>
+
+    <div class="produit">
+        <img src="images/beurre2.jpg" alt="Beurre liquide 2">
+        <h3>Beurre liquide 2</h3>
+        <p>1500 FCFA</p>
+        <button onclick="ajouterPanier('Beurre liquide 2',1500)">Ajouter</button>
+    </div>
+
+    <div class="produit">
+        <img src="images/beurre3.jpg" alt="Beurre bouteille">
+        <h3>Beurre bouteille</h3>
+        <p>1200 FCFA</p>
+        <button onclick="ajouterPanier('Beurre bouteille',1200)">Ajouter</button>
+    </div>
+
+    <div class="produit">
+        <img src="images/beurre4.jpg" alt="Beurre de vache">
+        <h3>Beurre de vache</h3>
+        <p>2000 FCFA</p>
+        <button onclick="ajouterPanier('Beurre de vache',2000)">Ajouter</button>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>77 000 00 00</p>
+    <p>Dakar, Sénégal</p>
+</section>
+
+<!-- PANIER -->
+<section id="panierSection">
+    <h2>Votre panier</h2>
+    <ul id="contenuPanier"></ul>
+    <h3 id="total">Total : 0 FCFA</h3>
+
+    <button onclick="commander()">Commander</button>
+    <button onclick="viderPanier()">Vider le panier</button>
+</section>
+
+<script src="script1.js"></script>
+</body>
+</html>
